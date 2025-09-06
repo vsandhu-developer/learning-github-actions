@@ -1,0 +1,9 @@
+In production branch name can be different like production branch for prod deployment
+
+there will be different branches for features and when feature implemented the developer will open a pull request to merge code with main branch
+
+Then the code is reviewed and then the code will be merged by owner to main branch
+
+-------------------
+
+In order to protect main branch so no one can push code directly to main branch we can setup rules in github ruleset/ branch ruleset and we can add like rules for main branch 
